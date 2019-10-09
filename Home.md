@@ -7,4 +7,4 @@ The following syntax can be utilized and will not be generated in the final text
 
 `[//]: # @body Enter the body of notes for the comment here`
 
-The above commenting syntax, inserted at the appropriate location within the material, will auto-generate a GitHub Issue under this project to be addressed Cry Havoc Studio editors.
+The above commenting syntax, inserted at the appropriate location within the material, will auto-generate a Github Issue under this project for careful review.
