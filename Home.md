@@ -1,7 +1,7 @@
 # Welcome to the SRD5 Info Wiki!
 
 ## Markdown Commenting Syntax
-The following syntax can be utilized and will not be generated in the final text under most Markdown editors.
+The following syntax can be utilized and will not be generated in the rendered text under most Markdown editors.
 
 `[//]: # @todo Title your todo comment here`
 
